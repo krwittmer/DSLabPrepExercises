@@ -19,7 +19,7 @@ namespace NeuralNetworkRegression
         " test data from file ");
 
       string trainFile =
-        "..\\..\\..\\Data\\people_train_data.txt";
+        "\\workspaces\\Data\\people_train_data.txt";
       // sex, age,  State,  income,  politics
       //  0   0.32  1 0 0   0.65400  0 0 1
       double[][] trainX = Utils.MatLoad(trainFile,
@@ -29,7 +29,7 @@ namespace NeuralNetworkRegression
         new int[] { 5 }, ',', "#"));
 
       string testFile =
-        "..\\..\\..\\Data\\people_test_data.txt";
+        "\\workspaces\\Data\\people_test_data.txt";
       double[][] testX = Utils.MatLoad(testFile,
         new int[] { 0, 1, 2, 3, 4, 6, 7, 8 }, ',', "#");
       double[] testY =
