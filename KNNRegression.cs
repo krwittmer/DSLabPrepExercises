@@ -11,7 +11,7 @@ namespace KNNRegression
       // 1. load data
       Console.WriteLine("\nLoading synthetic data");
       string trainFile =
-        "..\\..\\..\\Data\\synthetic_train_200.txt";
+        "Data/synthetic_train_200.txt";
       int[] colsX = new int[] { 0, 1, 2, 3, 4 };
       double[][] trainX =
         MatLoad(trainFile, colsX, ',', "#");
@@ -28,7 +28,7 @@ namespace KNNRegression
         Console.WriteLine(trainY[i].ToString("F4").PadLeft(8));
 
       string testFile =
-        "..\\..\\..\\Data\\synthetic_test_40.txt";
+        "Data/synthetic_test_40.txt";
       double[][] testX =
         MatLoad(testFile, colsX, ',', "#");
       double[] testY =

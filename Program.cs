@@ -5,7 +5,7 @@ namespace DSLabPrepExercises
     {
         static void Main(string[] args)
         {
-            goto KNNRegression;
+            goto NeuralNetworkRegression;
 
         KNNClassification:
             Console.WriteLine("Launching the KNN classification demo program");
